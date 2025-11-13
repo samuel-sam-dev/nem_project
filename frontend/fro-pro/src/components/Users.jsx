@@ -8,9 +8,9 @@ const Users = () => {
     id: null,
     name: "",
     email: "",
-    age: "",
+    age: " ",
     password: "",
-    role: "tenant",
+    role: "tenant",  
   });
 
   const fetchUsers = async () => {
@@ -19,7 +19,7 @@ const Users = () => {
       const res = await axios.get("http://localhost:4000/users");
       setUsers(res.data);
     } catch (err) {
-      console.error("Fetch error:", err);
+      console.error("Fetch errors:", err);
       alert("Failed to fetch users");
     } finally {
       setLoading(false);
